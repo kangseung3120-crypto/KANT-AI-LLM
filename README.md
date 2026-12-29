@@ -8,10 +8,12 @@
 | --- | --- |
 | [08-03](01_python/TIL_2026-08-03.md) | 입출력과 변수, 문자열, 조건문 |
 | [08-04](01_python/TIL_2026-08-04.md) | 반복문, 리스트와 딕셔너리 |
+| [08-04](01_python/TIL_2026-08-04_collections.md) | 슬라이싱, 튜플과 집합, 컴프리헨션, 정렬 기준 |
 | [08-05](01_python/TIL_2026-08-05.md) | 함수 |
 | [08-05](01_python/TIL_2026-08-05_algorithm.md) | 알고리즘: 정렬, 이진 탐색, 두 수의 합 |
 | [08-06](01_python/TIL_2026-08-06.md) | 파일과 JSON·JSONL, 예외 처리 |
 | [08-07](01_python/TIL_2026-08-07.md) | 클래스와 상속, dataclass, 모듈 |
+| [08-07](01_python/TIL_2026-08-07_testing.md) | `*args`와 `**kwargs`, pytest, logging |
 
 ## 02. AI 리터러시
 
