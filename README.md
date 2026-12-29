@@ -104,7 +104,12 @@
 | 날짜 | 내용 |
 | --- | --- |
 | [10-08](11_project2-lovecode/TIL_2026-10-08.md) | 주제와 5단계 구조 설계, 데이터 분할 계획 |
+| [10-12](11_project2-lovecode/TIL_2026-10-12.md) | TF-IDF와 BERT 분류 측정, 과적합 확인 |
 | [10-13](11_project2-lovecode/TIL_2026-10-13.md) | 해설 생성 모델 7종 비교와 자동 채점 검증 |
+| [10-13](11_project2-lovecode/TIL_2026-10-13_classifier.md) | 규칙 라벨과 축별 BERT로 분류 재측정 |
+| [10-14](11_project2-lovecode/TIL_2026-10-14.md) | LangChain 해설 체인과 재작성, 프롬프트 재측정 |
+| [10-15](11_project2-lovecode/TIL_2026-10-15.md) | LangChain 사용자 질문 답변, 구조화 출력 |
+| [10-16](11_project2-lovecode/TIL_2026-10-16.md) | LangChain 오류 분류와 발표, 측정 정리 |
 
 ## 12. RAG
 
