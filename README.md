@@ -200,7 +200,3 @@
 | --- | --- |
 | [12-23](20_cloud/TIL_2026-12-23.md) | 컨테이너 이미지, AWS 역할, SSM 접속 |
 | [12-29](20_cloud/TIL_2026-12-29.md) | ECR에 이미지를 올리고 EC2에서 실행 |
-
-## 실습 코드와 노트
-
-[기초수학](https://github.com/kangseung3120-crypto/basic-math) · [LangChain](https://github.com/kangseung3120-crypto/LangChain) · [RAG](https://github.com/kangseung3120-crypto/RAG) · [컨텍스트 엔지니어링](https://github.com/kangseung3120-crypto/context_engineering) · [LLMOps](https://github.com/kangseung3120-crypto/LLMOps)
