@@ -71,7 +71,7 @@
 | --- | --- |
 | [09-10](07_prompt-engineering/TIL_2026-09-10.md) | NumPy로 구현한 손실과 Attention, LLM 정렬 |
 | [09-11](07_prompt-engineering/TIL_2026-09-11.md) | LLM API, 프롬프트 실험, 구조화 출력 |
-| [09-18](07_prompt-engineering/TIL_2026-09-18.md) | 도구 호출, 이미지 입력, 안정적인 API 호출 |
+| [09-11](07_prompt-engineering/TIL_2026-09-11_tools.md) | 도구 호출, 이미지 입력, 안정적인 API 호출 |
 
 ## 08. 데이터 수집·API
 
