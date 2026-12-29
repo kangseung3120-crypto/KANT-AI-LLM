@@ -8,60 +8,55 @@
 | --- | --- |
 | [08-03](01_python/TIL_2026-08-03.md) | 입출력과 변수, 문자열, 조건문 |
 | [08-04](01_python/TIL_2026-08-04.md) | 반복문, 리스트와 딕셔너리 |
-| [08-04](01_python/TIL_2026-08-04_collections.md) | 슬라이싱, 튜플과 집합, 컴프리헨션, 정렬 기준 |
-| [08-05](01_python/TIL_2026-08-05.md) | 함수 |
-| [08-05](01_python/TIL_2026-08-05_algorithm.md) | 알고리즘: 정렬, 이진 탐색, 두 수의 합 |
-| [08-06](01_python/TIL_2026-08-06.md) | 파일과 JSON·JSONL, 예외 처리 |
-| [08-06](01_python/TIL_2026-08-06_generator.md) | 제너레이터, 데코레이터 |
-| [08-07](01_python/TIL_2026-08-07.md) | 클래스와 상속, dataclass, 모듈 |
-| [08-07](01_python/TIL_2026-08-07_testing.md) | `*args`와 `**kwargs`, pytest, logging |
+| [08-05](01_python/TIL_2026-08-05.md) | 슬라이싱, 튜플과 집합, 컴프리헨션, 정렬 기준 |
+| [08-06](01_python/TIL_2026-08-06.md) | 함수, `*args`와 `**kwargs` |
+| [08-07](01_python/TIL_2026-08-07.md) | 알고리즘: 정렬, 이진 탐색, 두 수의 합 |
+| [08-10](01_python/TIL_2026-08-10.md) | 파일과 JSON·JSONL, 예외 처리 |
+| [08-11](01_python/TIL_2026-08-11.md) | 제너레이터, 데코레이터 |
+| [08-12](01_python/TIL_2026-08-12.md) | 클래스와 상속, dataclass, 모듈 |
+| [08-13](01_python/TIL_2026-08-13.md) | pytest, logging |
 
 ## 02. AI 리터러시
 
 | 날짜 | 내용 |
 | --- | --- |
-| [08-06](02_ai-literacy/TIL_2026-08-06.md) | 생성형 AI의 원리와 한계, 프롬프트 작성 |
+| [08-14](02_ai-literacy/TIL_2026-08-14.md) | 생성형 AI의 원리와 한계, 프롬프트 작성 |
 
 ## 03. Git
 
 | 날짜 | 내용 |
 | --- | --- |
-| [08-07](03_git/TIL_2026-08-07.md) | Git 기본 흐름과 브랜치, 협업 |
+| [08-14](03_git/TIL_2026-08-14.md) | Git 기본 흐름과 브랜치, 협업 |
 
 ## 04. 기초수학
 
 | 날짜 | 내용 |
 | --- | --- |
-| [08-10](04_basic-math/TIL_2026-08-10.md) | NumPy 배열과 shape, 브로드캐스팅 |
-| [08-11](04_basic-math/TIL_2026-08-11.md) | 벡터와 내적, 행렬 곱, 특수 행렬과 행렬식 |
-| [08-12](04_basic-math/TIL_2026-08-12.md) | 선형 변환, 선형 독립과 rank, 연립방정식의 해 |
-| [08-13](04_basic-math/TIL_2026-08-13.md) | 고유값과 고유벡터, PCA 원리, 최소제곱법 |
-| [08-14](04_basic-math/TIL_2026-08-14.md) | 특이값 분해(SVD)와 PCA, 저랭크 근사 |
-| [08-18](04_basic-math/TIL_2026-08-18.md) | 텐서 shape, Cross Entropy, 역전파의 수학 |
+| [08-18](04_basic-math/TIL_2026-08-18.md) | NumPy 배열과 브로드캐스팅, 벡터와 코사인 유사도 |
+| [08-19](04_basic-math/TIL_2026-08-19.md) | 행렬 곱과 특수 행렬, 행렬식, 선형 변환 |
+| [08-20](04_basic-math/TIL_2026-08-20.md) | rank와 연립방정식, 최소제곱법, 고유값과 PCA 원리 |
+| [08-21](04_basic-math/TIL_2026-08-21.md) | 특이값 분해(SVD)와 PCA, 저랭크 근사 |
+| [08-24](04_basic-math/TIL_2026-08-24.md) | 텐서 shape, Cross Entropy, 역전파의 수학 |
 
 ## 05. 머신러닝
 
 | 날짜 | 내용 |
 | --- | --- |
-| [08-19](05_machine-learning/TIL_2026-08-19.md) | 머신러닝 전체 흐름, 평가지표, 과적합과 교차검증 |
-| [08-20](05_machine-learning/TIL_2026-08-20.md) | 모델 선택 기준과 앙상블, SHAP |
-| [08-21](05_machine-learning/TIL_2026-08-21.md) | 편향과 분산, 규제, 불균형 데이터 |
-| [08-24](05_machine-learning/TIL_2026-08-24.md) | 공정한 하이퍼파라미터 탐색과 파이프라인 |
+| [08-25](05_machine-learning/TIL_2026-08-25.md) | 머신러닝 전체 흐름, 평가지표, 과적합과 교차검증 |
+| [08-26](05_machine-learning/TIL_2026-08-26.md) | 모델 선택 기준과 앙상블, SHAP |
+| [08-27](05_machine-learning/TIL_2026-08-27.md) | 편향과 분산, 규제, 불균형 데이터, 파이프라인 |
 
 ## 06. 딥러닝
 
 | 날짜 | 내용 |
 | --- | --- |
-| [08-25](06_deep-learning/TIL_2026-08-25.md) | 딥러닝 학습 흐름, Tensor와 MLP 구조 |
-| [08-26](06_deep-learning/TIL_2026-08-26.md) | 활성화 함수와 출력층 |
-| [08-27](06_deep-learning/TIL_2026-08-27.md) | 손실 함수, 옵티마이저, Autograd |
-| [08-28](06_deep-learning/TIL_2026-08-28.md) | Dataset과 DataLoader, 학습 루프와 체크포인트 |
-| [08-31](06_deep-learning/TIL_2026-08-31.md) | 학습 곡선, Dropout, BatchNorm, Early Stopping |
-| [09-01](06_deep-learning/TIL_2026-09-01.md) | CNN 구조와 MLP 비교 실험 |
-| [09-02](06_deep-learning/TIL_2026-09-02.md) | RNN과 LSTM의 한계, 토크나이저 |
-| [09-03](06_deep-learning/TIL_2026-09-03.md) | Attention과 Multi-Head |
-| [09-04](06_deep-learning/TIL_2026-09-04.md) | Transformer 블록 구조 |
-| [09-07](06_deep-learning/TIL_2026-09-07.md) | BERT와 GPT, Hugging Face 기본 |
+| [08-28](06_deep-learning/TIL_2026-08-28.md) | 딥러닝 학습 흐름, Tensor와 MLP 구조 |
+| [08-31](06_deep-learning/TIL_2026-08-31.md) | 활성화 함수와 출력층, 손실 함수와 Autograd |
+| [09-01](06_deep-learning/TIL_2026-09-01.md) | Dataset과 DataLoader, 학습 루프와 체크포인트 |
+| [09-02](06_deep-learning/TIL_2026-09-02.md) | 학습 곡선, Early Stopping, CNN 구조 |
+| [09-03](06_deep-learning/TIL_2026-09-03.md) | RNN과 LSTM의 한계, 토크나이저 |
+| [09-04](06_deep-learning/TIL_2026-09-04.md) | Attention과 Multi-Head |
+| [09-07](06_deep-learning/TIL_2026-09-07.md) | Transformer 블록, BERT와 GPT, Hugging Face 기본 |
 | [09-08](06_deep-learning/TIL_2026-09-08.md) | 텍스트 분류 파인튜닝, PEFT와 텍스트 생성 설정 |
 
 ## 07. 딥러닝 실전·프롬프트
@@ -132,9 +127,9 @@
 | --- | --- |
 | [10-30](14_llmops/TIL_2026-10-30.md) | 실행 관측과 실패 원인 분석 |
 | [11-02](14_llmops/TIL_2026-11-02.md) | 평가 데이터와 변경 전후 검증 |
+| [11-02](14_llmops/TIL_2026-11-02_release.md) | 색인 갱신, 심판 모델 검증, 캐시, 배포 게이트 |
 | [11-03](14_llmops/TIL_2026-11-03.md) | 운영 지표 분석과 개선 |
 | [11-04](14_llmops/TIL_2026-11-04.md) | 개인정보, 출력 검증, 권한과 보안 평가 |
-| [11-04](14_llmops/TIL_2026-11-04_release.md) | 색인 갱신, 심판 모델 검증, 캐시, 배포 게이트 |
 
 ## 15. 프로젝트 3: 해운 문서 RAG
 
