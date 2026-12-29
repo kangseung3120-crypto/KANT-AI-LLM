@@ -12,6 +12,7 @@
 | [08-05](01_python/TIL_2026-08-05.md) | 함수 |
 | [08-05](01_python/TIL_2026-08-05_algorithm.md) | 알고리즘: 정렬, 이진 탐색, 두 수의 합 |
 | [08-06](01_python/TIL_2026-08-06.md) | 파일과 JSON·JSONL, 예외 처리 |
+| [08-06](01_python/TIL_2026-08-06_generator.md) | 제너레이터, 데코레이터 |
 | [08-07](01_python/TIL_2026-08-07.md) | 클래스와 상속, dataclass, 모듈 |
 | [08-07](01_python/TIL_2026-08-07_testing.md) | `*args`와 `**kwargs`, pytest, logging |
 
