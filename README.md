@@ -62,108 +62,145 @@
 | [09-03](06_deep-learning/TIL_2026-09-03.md) | Attention과 Multi-Head |
 | [09-04](06_deep-learning/TIL_2026-09-04.md) | Transformer 블록 구조 |
 | [09-07](06_deep-learning/TIL_2026-09-07.md) | BERT와 GPT, Hugging Face 기본 |
-| [09-08](06_deep-learning/TIL_2026-09-08.md) | 텍스트 분류 파인튜닝 |
-| [09-09](06_deep-learning/TIL_2026-09-09.md) | PEFT와 텍스트 생성 설정 |
+| [09-08](06_deep-learning/TIL_2026-09-08.md) | 텍스트 분류 파인튜닝, PEFT와 텍스트 생성 설정 |
 
 ## 07. 딥러닝 실전·프롬프트
 
 | 날짜 | 내용 |
 | --- | --- |
-| [09-10](07_prompt-engineering/TIL_2026-09-10.md) | NumPy로 구현한 손실과 Attention, LLM 정렬 |
-| [09-11](07_prompt-engineering/TIL_2026-09-11.md) | LLM API, 프롬프트 실험, 구조화 출력 |
-| [09-11](07_prompt-engineering/TIL_2026-09-11_tools.md) | 도구 호출, 이미지 입력, 안정적인 API 호출 |
+| [09-09](07_prompt-engineering/TIL_2026-09-09.md) | NumPy로 구현한 손실과 Attention, LLM 정렬 |
+| [09-10](07_prompt-engineering/TIL_2026-09-10.md) | LLM API, 프롬프트 실험, 구조화 출력 |
+| [09-11](07_prompt-engineering/TIL_2026-09-11.md) | 도구 호출, 이미지 입력, 안정적인 API 호출 |
 
-## 08. 데이터 수집·API
-
-| 날짜 | 내용 |
-| --- | --- |
-| [09-21](08_data-api/TIL_2026-09-21.md) | 데이터 수집 경로와 API 호출 |
-| [09-22](08_data-api/TIL_2026-09-22.md) | 데이터 정제와 FastAPI 기초 |
-| [09-23](08_data-api/TIL_2026-09-23.md) | 문서 API와 LLM 연결 |
-| [09-28](08_data-api/TIL_2026-09-28.md) | 비동기 호출과 재시도, 미들웨어 |
-
-## 09. LangChain
+## 08. 프로젝트 1: 오픈소스 LLM 비교
 
 | 날짜 | 내용 |
 | --- | --- |
-| [09-29](09_langchain/TIL_2026-09-29.md) | LangChain 구조와 프롬프트, 파서 |
-| [09-30](09_langchain/TIL_2026-09-30.md) | LCEL, 구조화 출력, Retriever |
-| [10-01](09_langchain/TIL_2026-10-01.md) | 대화 기록, 스트리밍, 재시도와 대체 경로 |
-| [10-02](09_langchain/TIL_2026-10-02.md) | 문서 Q&A 앱 통합 |
+| [09-14](08_project1-open-source/TIL_2026-09-14.md) | 요구사항 정리와 후보 모델 선정, Ollama 첫 호출 |
+| [09-15](08_project1-open-source/TIL_2026-09-15.md) | 평가 질문 설계와 로컬 모델 2종 비교 실험 |
+| [09-16](08_project1-open-source/TIL_2026-09-16.md) | 응답 채점, 재현성, 클라우드 모델 비교 |
+| [09-17](08_project1-open-source/TIL_2026-09-17.md) | 최종 모델 선정, 양자화와 임베딩 실험 |
 
-## 10. RAG
-
-| 날짜 | 내용 |
-| --- | --- |
-| [10-19](10_rag/TIL_2026-10-19.md) | RAG가 필요한 경우와 문서 준비 |
-| [10-20](10_rag/TIL_2026-10-20.md) | 청킹과 임베딩 검색 |
-| [10-21](10_rag/TIL_2026-10-21.md) | Qdrant 벡터 저장소와 데이터 갱신 |
-| [10-26](10_rag/TIL_2026-10-26.md) | 답변 근거와 보류, 하이브리드 검색 |
-| [10-27](10_rag/TIL_2026-10-27.md) | RAG 평가와 확장 |
-
-## 11. 컨텍스트 엔지니어링
+## 09. 데이터 수집·API
 
 | 날짜 | 내용 |
 | --- | --- |
-| [10-28](11_context-engineering/TIL_2026-10-28.md) | 컨텍스트 구성, 메모리, 토큰 예산, 프롬프트 인젝션 |
+| [09-21](09_data-api/TIL_2026-09-21.md) | 데이터 수집 경로와 API 호출 |
+| [09-22](09_data-api/TIL_2026-09-22.md) | 데이터 정제와 FastAPI 기초 |
+| [09-23](09_data-api/TIL_2026-09-23.md) | 문서 API와 LLM 연결 |
+| [09-28](09_data-api/TIL_2026-09-28.md) | 비동기 호출과 재시도, 미들웨어 |
 
-## 12. LLMOps
-
-| 날짜 | 내용 |
-| --- | --- |
-| [10-30](12_llmops/TIL_2026-10-30.md) | 실행 관측과 실패 원인 분석 |
-| [11-02](12_llmops/TIL_2026-11-02.md) | 평가 데이터와 변경 전후 검증 |
-| [11-03](12_llmops/TIL_2026-11-03.md) | 운영 지표 분석과 개선 |
-| [11-04](12_llmops/TIL_2026-11-04.md) | 개인정보, 출력 검증, 권한과 보안 평가 |
-| [11-16](12_llmops/TIL_2026-11-16.md) | 색인 갱신, 심판 모델 검증, 캐시, 배포 게이트 |
-
-## 13. 파인튜닝
+## 10. LangChain
 
 | 날짜 | 내용 |
 | --- | --- |
-| [11-17](13_fine-tuning/TIL_2026-11-17.md) | 학습 전 기준과 학습 데이터 |
-| [11-18](13_fine-tuning/TIL_2026-11-18.md) | 전체 가중치 SFT와 학습 재개 |
-| [11-19](13_fine-tuning/TIL_2026-11-19.md) | LIMA (Less Is More for Alignment) |
-| [11-20](13_fine-tuning/TIL_2026-11-20.md) | LoRA 저랭크 업데이트와 PEFT |
-| [11-23](13_fine-tuning/TIL_2026-11-23.md) | QLoRA 정리와 Unsloth 비교 |
-| [11-24](13_fine-tuning/TIL_2026-11-24.md) | DPO 코드 |
-| [11-25](13_fine-tuning/TIL_2026-11-25.md) | 파인튜닝 모델 평가와 서비스 연결 |
-| [11-27](13_fine-tuning/TIL_2026-11-27.md) | 최종 평가와 동결 |
-| [11-29](13_fine-tuning/TIL_2026-11-29.md) | 모듈 계약, 서비스 API, Langfuse 클라이언트 |
-| [11-30](13_fine-tuning/TIL_2026-11-30.md) | Langfuse 트레이싱 |
-| [12-01](13_fine-tuning/TIL_2026-12-01.md) | 서비스 API 테스트, Langfuse Cloud |
-| [12-02](13_fine-tuning/TIL_2026-12-02.md) | val loss 해석, Langfuse 실험 |
-| [12-04](13_fine-tuning/TIL_2026-12-04.md) | localhost와 IPv6, 평가 흐름 |
-| [12-07](13_fine-tuning/TIL_2026-12-07.md) | git merge-tree, 공통 인터페이스 변경 |
-| [12-08](13_fine-tuning/TIL_2026-12-08.md) | 부호검정과 판정 일치율 |
-| [12-09](13_fine-tuning/TIL_2026-12-09.md) | 최종 평가 실행 점검 |
-| [12-10](13_fine-tuning/TIL_2026-12-10.md) | GPU 리랭커, 빠진 지문 추적 |
+| [09-29](10_langchain/TIL_2026-09-29.md) | LangChain 구조와 프롬프트, 파서 |
+| [09-30](10_langchain/TIL_2026-09-30.md) | LCEL, 구조화 출력, Retriever |
+| [10-01](10_langchain/TIL_2026-10-01.md) | 대화 기록, 스트리밍, 재시도와 대체 경로 |
+| [10-02](10_langchain/TIL_2026-10-02.md) | 문서 Q&A 앱 통합 |
 
-## 14. API
+## 11. 프로젝트 2: 러브코드 (딥러닝)
 
 | 날짜 | 내용 |
 | --- | --- |
-| [11-26](14_api/TIL_2026-11-26.md) | FastAPI 요청과 응답 기초 |
-| [11-28](14_api/TIL_2026-11-28.md) | FastAPI 의존성 주입, JWT 로그인, SQLModel |
+| [10-08](11_project2-lovecode/TIL_2026-10-08.md) | 주제와 5단계 구조 설계, 데이터 분할 계획 |
+| [10-13](11_project2-lovecode/TIL_2026-10-13.md) | 해설 생성 모델 7종 비교와 자동 채점 검증 |
 
-## 15. AI 에이전트
-
-| 날짜 | 내용 |
-| --- | --- |
-| [12-14](15_ai-agent/TIL_2026-12-14.md) | 에이전트와 도구 호출 기초 |
-| [12-15](15_ai-agent/TIL_2026-12-15.md) | StateGraph, 체크포인터, 메모리 |
-| [12-16](15_ai-agent/TIL_2026-12-16.md) | MCP와 도구 목록 관리 |
-| [12-17](15_ai-agent/TIL_2026-12-17.md) | Supervisor와 멀티 에이전트, A2A |
-| [12-18](15_ai-agent/TIL_2026-12-18.md) | 사람 승인과 중단·재개, 재승인 |
-| [12-21](15_ai-agent/TIL_2026-12-21.md) | 도구 권한, 개인정보 가리기, 프롬프트 주입 |
-| [12-22](15_ai-agent/TIL_2026-12-22.md) | 에이전트 관측, 평가, 재시도, 중복 방지 |
-
-## 16. 클라우드
+## 12. RAG
 
 | 날짜 | 내용 |
 | --- | --- |
-| [12-23](16_cloud/TIL_2026-12-23.md) | 컨테이너 이미지, AWS 역할, SSM 접속 |
-| [12-29](16_cloud/TIL_2026-12-29.md) | ECR에 이미지를 올리고 EC2에서 실행 |
+| [10-19](12_rag/TIL_2026-10-19.md) | RAG가 필요한 경우와 문서 준비 |
+| [10-20](12_rag/TIL_2026-10-20.md) | 청킹과 임베딩 검색 |
+| [10-21](12_rag/TIL_2026-10-21.md) | Qdrant 벡터 저장소와 데이터 갱신 |
+| [10-26](12_rag/TIL_2026-10-26.md) | 답변 근거와 보류, 하이브리드 검색 |
+| [10-27](12_rag/TIL_2026-10-27.md) | RAG 평가와 확장 |
+
+## 13. 컨텍스트 엔지니어링
+
+| 날짜 | 내용 |
+| --- | --- |
+| [10-28](13_context-engineering/TIL_2026-10-28.md) | 컨텍스트 구성, 메모리, 토큰 예산, 프롬프트 인젝션 |
+
+## 14. LLMOps
+
+| 날짜 | 내용 |
+| --- | --- |
+| [10-30](14_llmops/TIL_2026-10-30.md) | 실행 관측과 실패 원인 분석 |
+| [11-02](14_llmops/TIL_2026-11-02.md) | 평가 데이터와 변경 전후 검증 |
+| [11-03](14_llmops/TIL_2026-11-03.md) | 운영 지표 분석과 개선 |
+| [11-04](14_llmops/TIL_2026-11-04.md) | 개인정보, 출력 검증, 권한과 보안 평가 |
+| [11-04](14_llmops/TIL_2026-11-04_release.md) | 색인 갱신, 심판 모델 검증, 캐시, 배포 게이트 |
+
+## 15. 프로젝트 3: 해운 문서 RAG
+
+| 날짜 | 내용 |
+| --- | --- |
+| [11-05](15_project3-shipping-rag/TIL_2026-11-05.md) | 데이터 탐색과 PDF 추출 첫 실험 |
+| [11-06](15_project3-shipping-rag/TIL_2026-11-06.md) | 파싱, 청킹, 임베딩 모델, 검색 방식 비교 |
+| [11-08](15_project3-shipping-rag/TIL_2026-11-08.md) | PR 나누기와 팀 규칙, CI |
+| [11-09](15_project3-shipping-rag/TIL_2026-11-09.md) | 리뷰 반영과 색인 코드 흐름 |
+| [11-10](15_project3-shipping-rag/TIL_2026-11-10.md) | 튜터 리뷰, 다른 PDF로 확장성 실험, t-test |
+| [11-11](15_project3-shipping-rag/TIL_2026-11-11.md) | 파서 도구 비교, 검색 실패 분석, 이메일 버그 수정 |
+| [11-12](15_project3-shipping-rag/TIL_2026-11-12.md) | 다른 양식 대비 실험, 조용한 오류 점검 |
+| [11-13](15_project3-shipping-rag/TIL_2026-11-13.md) | 청크 크기 실험, 내가 만든 부분 다시 정리 |
+
+## 16. 파인튜닝
+
+| 날짜 | 내용 |
+| --- | --- |
+| [11-17](16_fine-tuning/TIL_2026-11-17.md) | 학습 전 기준과 학습 데이터 |
+| [11-18](16_fine-tuning/TIL_2026-11-18.md) | 전체 가중치 SFT와 학습 재개 |
+| [11-19](16_fine-tuning/TIL_2026-11-19.md) | LIMA (Less Is More for Alignment) |
+| [11-20](16_fine-tuning/TIL_2026-11-20.md) | LoRA 저랭크 업데이트와 PEFT |
+| [11-23](16_fine-tuning/TIL_2026-11-23.md) | QLoRA 정리와 Unsloth 비교 |
+| [11-24](16_fine-tuning/TIL_2026-11-24.md) | DPO 코드 |
+| [11-25](16_fine-tuning/TIL_2026-11-25.md) | 파인튜닝 모델 평가와 서비스 연결 |
+| [11-27](16_fine-tuning/TIL_2026-11-27.md) | 최종 평가와 동결 |
+
+## 17. API
+
+| 날짜 | 내용 |
+| --- | --- |
+| [11-26](17_api/TIL_2026-11-26.md) | FastAPI 요청과 응답 기초 |
+| [11-28](17_api/TIL_2026-11-28.md) | FastAPI 의존성 주입, JWT 로그인, SQLModel |
+
+## 18. 프로젝트 4: 법률 QA 파인튜닝
+
+| 날짜 | 내용 |
+| --- | --- |
+| [11-28](18_project4-law-finetune/TIL_2026-11-28.md) | 공통 계약과 모듈 목업, 조립 구조 |
+| [11-29](18_project4-law-finetune/TIL_2026-11-29.md) | 모듈 계약, 서비스 API, Langfuse 클라이언트 |
+| [11-30](18_project4-law-finetune/TIL_2026-11-30.md) | Langfuse 트레이싱 |
+| [12-01](18_project4-law-finetune/TIL_2026-12-01.md) | 서비스 API 테스트, Langfuse Cloud |
+| [12-02](18_project4-law-finetune/TIL_2026-12-02.md) | val loss 해석, Langfuse 실험 |
+| [12-03](18_project4-law-finetune/TIL_2026-12-03.md) | 문항 그룹 묶기, 토큰 한도, Langfuse 요청 기록 |
+| [12-04](18_project4-law-finetune/TIL_2026-12-04.md) | localhost와 IPv6, 평가 흐름 |
+| [12-05](18_project4-law-finetune/TIL_2026-12-05.md) | 여러 쪽 지문 계약, 학습 입력 청크 |
+| [12-06](18_project4-law-finetune/TIL_2026-12-06.md) | 검색 비교 명령 |
+| [12-07](18_project4-law-finetune/TIL_2026-12-07.md) | git merge-tree, 공통 인터페이스 변경 |
+| [12-08](18_project4-law-finetune/TIL_2026-12-08.md) | 부호검정과 판정 일치율 |
+| [12-09](18_project4-law-finetune/TIL_2026-12-09.md) | 최종 평가 실행 점검 |
+| [12-10](18_project4-law-finetune/TIL_2026-12-10.md) | GPU 리랭커, 빠진 지문 추적 |
+
+## 19. AI 에이전트
+
+| 날짜 | 내용 |
+| --- | --- |
+| [12-14](19_ai-agent/TIL_2026-12-14.md) | 에이전트와 도구 호출 기초 |
+| [12-15](19_ai-agent/TIL_2026-12-15.md) | StateGraph, 체크포인터, 메모리 |
+| [12-16](19_ai-agent/TIL_2026-12-16.md) | MCP와 도구 목록 관리 |
+| [12-17](19_ai-agent/TIL_2026-12-17.md) | Supervisor와 멀티 에이전트, A2A |
+| [12-18](19_ai-agent/TIL_2026-12-18.md) | 사람 승인과 중단·재개, 재승인 |
+| [12-21](19_ai-agent/TIL_2026-12-21.md) | 도구 권한, 개인정보 가리기, 프롬프트 주입 |
+| [12-22](19_ai-agent/TIL_2026-12-22.md) | 에이전트 관측, 평가, 재시도, 중복 방지 |
+
+## 20. 클라우드
+
+| 날짜 | 내용 |
+| --- | --- |
+| [12-23](20_cloud/TIL_2026-12-23.md) | 컨테이너 이미지, AWS 역할, SSM 접속 |
+| [12-29](20_cloud/TIL_2026-12-29.md) | ECR에 이미지를 올리고 EC2에서 실행 |
 
 ## 실습 코드와 노트
 
