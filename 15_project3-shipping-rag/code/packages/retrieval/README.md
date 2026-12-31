@@ -22,7 +22,7 @@
 - `retriever.index`는 주입받은 `IndexManifest`다. 평가기와 백엔드가 인덱스 신원을 읽는 경로다.
 - 정답·평가 정보를 검색에 쓰지 않고, Langfuse에 의존하지 않는다.
 
-자세한 규칙은 [`CLAUDE.md`](CLAUDE.md)와 루트 [`CONTRACTS.md`](../../CONTRACTS.md)를 본다.
+자세한 규칙은 루트 [`CONTRACTS.md`](../../CONTRACTS.md)를 본다.
 
 ## 목업 (`src/retrieval/mock/`)
 

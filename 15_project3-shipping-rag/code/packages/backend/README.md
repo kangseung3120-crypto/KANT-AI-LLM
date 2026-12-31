@@ -25,7 +25,7 @@ FastAPI 라우터(`/health`, `/query`, `/session/{id}`), 질문 → 검색 → �
 - 캐시 키에는 질문·`retrieval_mode`·`k`·`index_name`+`embedder_id`·프롬프트 버전이 들어간다. 세션 이력을 프롬프트에 쓰면 이력도 키에 넣거나 캐시를 우회한다(멀티턴이 이력을 프롬프트에 쓰므로 이력이 있는 요청은 캐시를 우회한다. 아래 답변 캐시 항목).
 - 검색된 문서의 문장은 지시가 아니라 데이터다(`security` 문항의 공격 문구).
 
-자세한 규칙은 [`CLAUDE.md`](CLAUDE.md)와 루트 [`CONTRACTS.md`](../../CONTRACTS.md)를 본다.
+자세한 규칙은 루트 [`CONTRACTS.md`](../../CONTRACTS.md)를 본다.
 
 ## 목업과 실제 구현 전환
 

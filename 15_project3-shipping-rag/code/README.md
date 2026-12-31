@@ -185,11 +185,10 @@ uv run python -m app.cli compare-security                                # 보�
 
 | 문서 | 내용 |
 |---|---|
-| [CLAUDE.md](CLAUDE.md) | 사람·에이전트 공통 작업 규칙: 절대 규칙, 브랜치·PR, 모듈 설계 원칙, 명령 |
 | [CONTRACTS.md](CONTRACTS.md) | 모듈 계약 요약, 조립, 변경 절차, 팀 합의가 필요한 결정 |
 | [contracts/viewer.html](contracts/viewer.html) | 계약을 그림으로 확인 (브라우저로 연다) |
 | [contracts/CHANGELOG.md](contracts/CHANGELOG.md) | 계약 버전별 변경 기록 |
-| `packages/*/README.md`, `packages/*/CLAUDE.md` | 모듈별 목적·인터페이스·설계 결정, 모듈 작업 규칙 |
+| `packages/*/README.md` | 모듈별 목적·인터페이스·설계 결정, 모듈 작업 규칙 |
 | [frontend/README.md](frontend/README.md) | 프론트 실행·화면 로그·API 타입 생성 |
 
 코드가 원본이다. 문서와 코드(`packages/common`)가 다르면 코드가 맞다.
