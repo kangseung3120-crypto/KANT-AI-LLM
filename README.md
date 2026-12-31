@@ -209,3 +209,4 @@
 | [12-23](20_cloud/TIL_2026-12-23.md) | 컨테이너 이미지, AWS 역할, SSM 접속 |
 | [12-29](20_cloud/TIL_2026-12-29.md) | ECR에 이미지를 올리고 EC2에서 실행 |
 | [12-30](20_cloud/TIL_2026-12-30.md) | Terraform 상태 파일과 plan, 교체와 정리 확인 |
+| [12-31](20_cloud/TIL_2026-12-31.md) | Kubernetes Deployment와 Service, 준비 상태 확인 |
