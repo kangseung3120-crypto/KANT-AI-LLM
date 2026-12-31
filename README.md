@@ -69,6 +69,8 @@
 
 ## 08. 프로젝트 1: 오픈소스 LLM 비교
 
+개인 프로젝트 · [코드](08_project1-open-source/code)
+
 | 날짜 | 내용 |
 | --- | --- |
 | [09-14](08_project1-open-source/TIL_2026-09-14.md) | 요구사항 정리와 후보 모델 선정, Ollama 첫 호출 |
@@ -95,6 +97,8 @@
 | [10-02](10_langchain/TIL_2026-10-02.md) | 문서 Q&A 앱 통합 |
 
 ## 11. 프로젝트 2: 러브코드 (딥러닝)
+
+팀 프로젝트 · 담당: 해설 모델 비교 · [코드](11_project2-lovecode/code)
 
 | 날짜 | 내용 |
 | --- | --- |
@@ -133,6 +137,8 @@
 
 ## 15. 프로젝트 3: 해운 문서 RAG
 
+팀 프로젝트 · 담당: PDF 파싱, 청킹, 색인 · [코드](15_project3-shipping-rag/code) · [팀 저장소](https://github.com/kant-proj3-team3/shipping_rag)
+
 | 날짜 | 내용 |
 | --- | --- |
 | [11-05](15_project3-shipping-rag/TIL_2026-11-05.md) | 데이터 탐색과 PDF 추출 첫 실험 |
@@ -165,6 +171,8 @@
 | [11-28](17_api/TIL_2026-11-28.md) | FastAPI 의존성 주입, JWT 로그인, SQLModel |
 
 ## 18. 프로젝트 4: 법률 QA 파인튜닝
+
+팀 프로젝트 · 담당: 백엔드 서비스 · [코드](18_project4-law-finetune/code) · [팀 저장소](https://github.com/kant-proj4-team5/korag-law-finetune)
 
 | 날짜 | 내용 |
 | --- | --- |
